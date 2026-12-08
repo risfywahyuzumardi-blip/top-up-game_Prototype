@@ -6,7 +6,7 @@ export default function GamePicker({ service, onPick, onBack }) {
     <Head title={T[service][0]} sub={T[service][1]} onBack={onBack} back="← Kembali ke Beranda" />
     <div className="ggrid">{games.map((g) => (
       <div className="gcard" key={g.id} onClick={() => onPick(g)}>
-        <Cover src={`/images/games/${g.id}.jpg`} name={g.name} color={g.color} />
+        <Cover src={`${import.meta.env.BASE_URL}images/games/${g.id}.jpg`} name={g.name} color={g.color} />
         <div className="nm">{g.name}</div>
       </div>))}
     </div>
